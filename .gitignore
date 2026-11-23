@@ -14,3 +14,7 @@ dalillar/
 # Agent baholash: shaxsiy holatlar va hisobotlar git'ga joylanmaydi
 osint-tool/backend/eval/*.private.jsonl
 osint-tool/backend/eval/reports/
+
+# Mahalliy ma'lumot yuklamalari (gov reyestrlari, kodda ishlatilmaydi — repoga joylanmaydi)
+/datasets/
+/1-001-*.csv
